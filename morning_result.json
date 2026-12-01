@@ -1,21 +1,21 @@
 {
-  "timestamp": "2026-12-01T08:01:30.512950+09:00",
+  "timestamp": "2026-12-02T08:01:23.299885+09:00",
   "market_ctx": {
     "nikkei": {
-      "price": 58711.0,
-      "change_pct": 2.11
+      "price": 60071.0,
+      "change_pct": 2.32
     },
     "usdjpy": {
-      "price": 159.61,
-      "change_pct": 0.21
+      "price": 160.8,
+      "change_pct": 0.78
     },
     "sp500": {
-      "price": 7345.0,
-      "change_pct": 0.65
+      "price": 7404.0,
+      "change_pct": 0.81
     },
     "nasdaq": {
-      "price": 24479.0,
-      "change_pct": 1.45
+      "price": 24800.0,
+      "change_pct": 1.31
     },
     "has_major_event": false,
     "event_impact": "NONE",
@@ -23,38 +23,5 @@
     "market_score": 40,
     "market_bias": "強気"
   },
-  "candidates": [
-    {
-      "code": "5401.T",
-      "name": "日本製鉄",
-      "sector": "鉄鋼",
-      "close": 700.0,
-      "price_change_pct": 2.12,
-      "volume_ratio": 1.36,
-      "score": 77.0,
-      "indicators": {
-        "volume_ratio": 1.36,
-        "volume_points": 10,
-        "price_change_pct": 2.12,
-        "rsi": 61.8,
-        "macd": 7.1892,
-        "macd_signal": 7.7111,
-        "macd_golden_cross": false,
-        "bb_position": 79.5,
-        "ma5": 683.0,
-        "ma25": 676.0,
-        "perfect_order": true
-      },
-      "targets": {
-        "entry": 702,
-        "target1": 709,
-        "target2": 723,
-        "stop": 695,
-        "rr_ratio": 1.0,
-        "pivot": 686,
-        "s1": 682,
-        "atr": 14
-      }
-    }
-  ]
+  "candidates": []
 }
