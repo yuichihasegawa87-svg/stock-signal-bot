@@ -1,27 +1,27 @@
 {
-  "timestamp": "2026-12-12T08:01:18.472569+09:00",
+  "timestamp": "2026-12-15T08:01:26.356552+09:00",
   "market_ctx": {
     "nikkei": {
-      "price": 59814.0,
-      "change_pct": 0.77
+      "price": 57565.0,
+      "change_pct": -3.76
     },
     "usdjpy": {
-      "price": 161.37,
-      "change_pct": 0.17
+      "price": 161.8,
+      "change_pct": 0.15
     },
     "sp500": {
-      "price": 7066.0,
-      "change_pct": 0.28
+      "price": 6985.0,
+      "change_pct": -1.15
     },
     "nasdaq": {
-      "price": 23588.0,
-      "change_pct": 1.09
+      "price": 23309.0,
+      "change_pct": -1.18
     },
     "has_major_event": false,
     "event_impact": "NONE",
     "event_summary": "",
-    "market_score": 40,
-    "market_bias": "強気"
+    "market_score": 10,
+    "market_bias": "弱気"
   },
   "candidates": []
 }
