@@ -1,27 +1,92 @@
 {
-  "timestamp": "2026-12-18T08:01:24.718453+09:00",
+  "timestamp": "2026-12-19T08:01:33.120030+09:00",
   "market_ctx": {
     "nikkei": {
-      "price": 58033.0,
-      "change_pct": -0.28
+      "price": 59766.0,
+      "change_pct": 2.99
     },
     "usdjpy": {
-      "price": 161.48,
-      "change_pct": -0.19
+      "price": 161.78,
+      "change_pct": -0.23
     },
     "sp500": {
-      "price": 7197.0,
-      "change_pct": 3.19
+      "price": 7301.0,
+      "change_pct": 1.46
     },
     "nasdaq": {
-      "price": 24420.0,
-      "change_pct": 4.14
+      "price": 24888.0,
+      "change_pct": 1.92
     },
     "has_major_event": false,
     "event_impact": "NONE",
     "event_summary": "",
-    "market_score": 20,
-    "market_bias": "中立"
+    "market_score": 30,
+    "market_bias": "強気"
   },
-  "candidates": []
+  "candidates": [
+    {
+      "code": "9433.T",
+      "name": "KDDI",
+      "sector": "通信",
+      "close": 2878.0,
+      "price_change_pct": 1.75,
+      "volume_ratio": 1.96,
+      "score": 73.0,
+      "indicators": {
+        "volume_ratio": 1.96,
+        "volume_points": 15,
+        "price_change_pct": 1.75,
+        "rsi": 68.0,
+        "macd": -1.6378,
+        "macd_signal": -7.7597,
+        "macd_golden_cross": false,
+        "bb_position": 93.9,
+        "ma5": 2845.0,
+        "ma25": 2843.0,
+        "perfect_order": true
+      },
+      "targets": {
+        "entry": 2887,
+        "target1": 2916,
+        "target2": 2974,
+        "stop": 2858,
+        "rr_ratio": 1.0,
+        "pivot": 2818,
+        "s1": 2806,
+        "atr": 58
+      }
+    },
+    {
+      "code": "8001.T",
+      "name": "伊藤忠商事",
+      "sector": "商社",
+      "close": 2259.0,
+      "price_change_pct": 2.03,
+      "volume_ratio": 1.72,
+      "score": 40.0,
+      "indicators": {
+        "volume_ratio": 1.72,
+        "volume_points": 10,
+        "price_change_pct": 2.03,
+        "rsi": 41.7,
+        "macd": -24.2011,
+        "macd_signal": -15.7551,
+        "macd_golden_cross": false,
+        "bb_position": 37.9,
+        "ma5": 2233.0,
+        "ma25": 2297.0,
+        "perfect_order": false
+      },
+      "targets": {
+        "entry": 2266,
+        "target1": 2289,
+        "target2": 2335,
+        "stop": 2243,
+        "rr_ratio": 1.0,
+        "pivot": 2209,
+        "s1": 2196,
+        "atr": 46
+      }
+    }
+  ]
 }
