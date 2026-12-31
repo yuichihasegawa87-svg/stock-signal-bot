@@ -1,27 +1,92 @@
 {
-  "timestamp": "2026-12-30T08:01:23.436997+09:00",
+  "timestamp": "2027-01-01T08:01:25.976210+09:00",
   "market_ctx": {
     "nikkei": {
-      "price": 59947.0,
-      "change_pct": -0.49
-    },
-    "usdjpy": {
-      "price": 162.72,
+      "price": 61060.0,
       "change_pct": 0.5
     },
+    "usdjpy": {
+      "price": 162.75,
+      "change_pct": 0.01
+    },
     "sp500": {
-      "price": 7393.0,
-      "change_pct": -0.34
+      "price": 7266.0,
+      "change_pct": -0.9
     },
     "nasdaq": {
-      "price": 24936.0,
-      "change_pct": -0.61
+      "price": 24493.0,
+      "change_pct": -0.96
     },
     "has_major_event": false,
     "event_impact": "NONE",
     "event_summary": "",
-    "market_score": 10,
-    "market_bias": "弱気"
+    "market_score": 20,
+    "market_bias": "中立"
   },
-  "candidates": []
+  "candidates": [
+    {
+      "code": "8591.T",
+      "name": "オリックス",
+      "sector": "金融",
+      "close": 5528.0,
+      "price_change_pct": 0.97,
+      "volume_ratio": 1.43,
+      "score": 59.0,
+      "indicators": {
+        "volume_ratio": 1.43,
+        "volume_points": 10,
+        "price_change_pct": 0.97,
+        "rsi": 61.3,
+        "macd": -8.277,
+        "macd_signal": -44.7799,
+        "macd_golden_cross": false,
+        "bb_position": 84.8,
+        "ma5": 5422.0,
+        "ma25": 5387.0,
+        "perfect_order": true
+      },
+      "targets": {
+        "entry": 5545,
+        "target1": 5600,
+        "target2": 5712,
+        "stop": 5501,
+        "rr_ratio": 1.25,
+        "pivot": 5445,
+        "s1": 5415,
+        "atr": 87
+      }
+    },
+    {
+      "code": "5401.T",
+      "name": "日本製鉄",
+      "sector": "鉄鋼",
+      "close": 736.0,
+      "price_change_pct": 1.49,
+      "volume_ratio": 1.8,
+      "score": 58.0,
+      "indicators": {
+        "volume_ratio": 1.8,
+        "volume_points": 15,
+        "price_change_pct": 1.49,
+        "rsi": 74.0,
+        "macd": 10.5247,
+        "macd_signal": 5.3209,
+        "macd_golden_cross": false,
+        "bb_position": 108.0,
+        "ma5": 719.0,
+        "ma25": 693.0,
+        "perfect_order": true
+      },
+      "targets": {
+        "entry": 738,
+        "target1": 745,
+        "target2": 760,
+        "stop": 732,
+        "rr_ratio": 1.17,
+        "pivot": 722,
+        "s1": 720,
+        "atr": 11
+      }
+    }
+  ]
 }
