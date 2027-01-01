@@ -1,13 +1,13 @@
 {
-  "timestamp": "2027-01-01T08:01:25.976210+09:00",
+  "timestamp": "2027-01-02T08:01:25.715812+09:00",
   "market_ctx": {
     "nikkei": {
       "price": 61060.0,
       "change_pct": 0.5
     },
     "usdjpy": {
-      "price": 162.75,
-      "change_pct": 0.01
+      "price": 162.55,
+      "change_pct": 0.08
     },
     "sp500": {
       "price": 7266.0,
